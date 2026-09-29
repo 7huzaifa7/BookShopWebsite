@@ -1,0 +1,108 @@
+<!--First html page-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src = "../jsFiles/index.js"></script>
+        <link rel="stylesheet" href = "../cssFile/index.css">
+
+        <!--Website logo-->
+        
+        <meta charset="UTF-8"> <!-- Meta Tags-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>,
+ 
+        <h1 id="MainTitle">BookVault</h1>
+        
+        
+        
+        <div class="logo-line"></div>
+
+        <header>
+            <p class = "slogan" > Read | Discover | Imagine</p>
+        </header>
+
+
+    <nav class = "navbar"> <!--Responsive Design , The navigation bar -->
+        <h2 class="menu"></h2>
+        <button class = "menuBtn" onclick = "toggleMenu()">☰</button> <!--Connect to JS toggleMenu() Function-->
+
+        <div class="navigationSection" id = "navLinks">
+            <a href="../htmlFiles/index.html">Home </a> <!--Button for Home -->
+            <a href="../htmlFiles/aboutUs.html">About Us </a> <!--Button for About Us -->
+            <a href="../htmlFiles/contactUs.html">Contact Us </a> <!--Button for Contact Us-->
+        </div>
+        </nav>
+
+
+        <div class="bookSection"> <!-- seperate section for each book to make code easier to read and maintain-->
+
+            <div class="theAl">
+                <h3>The Alchemist - Paulo Coelho</h3> <!--Book Name-->
+                <img class="bookImg" src="../images/TheAlchemist.jpg" alt="Cover of The Alchemist book"> <!--Image of the book-->
+                <p class="descriptionTxt">This text is a magical fable about learning to listen to your heart, read the omens strewn along life's path and, above all, following your dreams. The book tells the story of Santiago, an Andalusian shepherd boy who dreams of travelling the world in search of a fabulous worldly treasure.</p> <!--Decription of the book-->
+                <a href="pay.html" class="payBtn">Purchase</a>
+            </div>
+
+            <div class="animalF">
+                <h3>Animal Farm - George Orwell</h3> <!--Book Name-->
+                <img class="bookImg" src="../images/AnimalFarm.jpg" alt="Cover of The Animal Farm book"> <!--Image of the book-->
+                <p class="descriptionTxt">Animal Farm tells the story of farm animals who rebel to create a fair society, but the pigs slowly take control and become dictators. The rise of the pig Napoleon is a direct allegory of Joseph Stalin, showing how power can corrupt and turn a revolution into a new form of oppression.</p> <!--Description of the book-->
+                <a href="../htmlFiles/pay.html" class="payBtn">Purchase</a>
+            </div>
+
+            <div class="cantHM">
+                <h3>Can't Hurt Me - David Goggins</h3> <!--Book Name-->
+                <img class="bookImg" src="../images/cantHurtMe.jpg" alt="Cover of The Can't Hurt Me book"> <!--Image of the book-->
+                <p class="descriptionTxt">Based on a True story of David Goggins, who overcame abuse, poverty, and obesity to become a Navy SEAL and ultra‑athlete. His journey shows how mental toughness and discipline can push a person far beyond their limits.</p> <!--Description of the book-->
+                <a href="../htmlFiles/pay.html" class="payBtn">Purchase</a>
+            </div>
+
+            <div class="diaryOWK">
+                <h3>Diary of a Wimpy Kid - Jeff Kinney</h3> <!--Book Name-->
+                <img class="bookImg" src="../images/diaryofaWimpykidjpg.jpg" alt="Cover of The Diary of a Wimpy Kid book"> <!--Image of the book-->
+                <p class="descriptionTxt">Diary of a Wimpy Kid follows Greg Heffley, a middle‑school kid who deals with embarrassing moments, school drama, and hilarious everyday problems. His diary shows the funny, awkward, and relatable struggles of growing up.</p> <!--Description of the book-->
+                <a href="../htmlFiles/pay.html" class="payBtn">Purchase</a>
+            </div>
+
+        </div> <!-- end of bookSection -->
+
+
+
+</div> <!-- end of bookSection -->
+
+<!-- Quotes left and right side of the screen-->
+
+<div class="side-quote-box left-quote">
+    <div class="quote-item">“A reader lives a thousand lives before he dies.”</div>
+    <div class="quote-divider"></div>
+    <div class="quote-item">“Books are uniquely portable magic.”</div>
+</div>
+
+<div class="side-quote-box right-quote">
+    <div class="quote-item">“A book is a dream you hold in your hands.”</div>
+    <div class="quote-divider"></div>
+    <div class="quote-item">“Reading is essential for those who seek to rise above.”</div>
+</div>
+
+
+
+
+<footer class = "footer">
+    <p>BookVault © 2026 </p> <!--Footer section-->
+
+        <!--Footer extra info-->
+    <footer>
+    
+    67 Pixel Street, Manchester, UK<br>
+    Contact: support@bookvaultUK.com<br>
+    Designed by Huzaifa Zubair
+</footer>
+
+</footer>
+
+    </body>
+</html>

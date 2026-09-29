@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel = "stylesheet" href = "../cssFile/index.css"> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Complete</title>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    
+</head>
+
+<body class = "successPage">
+
+    <div class="successContainer">
+        <h1 class="successTitle">Order Successful</h1>
+
+        
+<h2>Your order number:</h2>
+<div id="orderNumber" style="font-size: 1.6rem; color: #72b472; margin-top: 10px;"></div>
+
+<script src="../jsFiles/success.js"></script>
+
+        <p class="successMsg">
+            Thank you for your purchase. Your order has been completed :) </p>
+
+            <h2>Your card:</h2>
+   <div id="cardLast4" style="font-size: 1.4rem; color: #72b472; margin-top: 10px;"></div>
+
+   <script>
+document.addEventListener("DOMContentLoaded", function () {
+    let last4 = localStorage.getItem("last4"); // make localStorage use js
+
+    if (last4) {
+        document.getElementById("cardLast4").textContent = "**** **** **** " + last4;
+    }
+     });
+</script>
+
+
+       
+
+        <p class="successMsg">
+            Return to the Home Page.
+        </p>
+
+        <a href="../htmlFiles/index.html" class="homeBtn">Return Home</a>
+    </div>
+
+<footer class = "footer">
+    <p>BookVault © 2026 </p> <!--Footer section-->
+
+        <!--Footer extra info-->
+    <footer class = "extraFoot">
+    
+    67 Pixel Street, Manchester, UK<br>
+    Contact: support@bookvaultUK.com<br>
+    Designed by Huzaifa Zubair
+</footer>
+
+</footer>
+
+    </body>
+</html>

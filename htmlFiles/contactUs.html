@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <title>Contact Us</title>
+
+    <link rel="stylesheet" href="../cssFile/index.css">
+</head>
+
+<body class="contactPage">
+
+    <!-- NAVBAR (same as other pages) -->
+    <div class="navbar">
+        <button class="menuBtn" onclick="toggleMenu()">☰</button>
+
+        <div id="menuDropdown" class="navigationSection" style="display:none;">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById("menuDropdown");
+            menu.style.display = (menu.style.display === "none") ? "flex" : "none";
+        }
+    </script>
+
+    <!-- MAIN CONTENT -->
+    <div class="contactContainer">
+
+        <!-- Box 1 -->
+        <div class="contactBox">
+            <h1 class="contactTitle">Contact Us</h1>
+            <p class="contactTxt">
+                If you have any questions, feedback, or issues, feel free to reach out using the form below.
+                We aim to respond within 1–2 working days.
+            </p>
+        </div>
+
+        <!-- Box 2 -->
+        <div class="contactBox">
+            <h2 class="contactSub">Contact Information</h2>
+            <p class="contactTxt">
+                <strong>Email:</strong> support@bookvault.com<br>
+                <strong>Phone:</strong> +44 0161 555 0192<br>
+                <strong>Address:</strong> 67 Pixel street, Manchester, M1 3AB<br>
+                <strong>Opening Hours:</strong> Mon–Fri, 9am–5pm
+            </p>
+        </div>
+
+        <!-- Box 3 -->
+        <div class="contactBox">
+            <h2 class="contactSub">Send Us a Message</h2>
+
+            <form class="contactForm">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" placeholder="Write your message here"></textarea>
+
+                <button type="submit" class="contactBtn">Send Message</button>
+            </form>
+        </div>
+
+        <a href="../htmlFiles/index.html" class="homeBtn">Return Home</a>
+
+    </div>
+
+    <footer class="footer">
+        <p>BookVault © 2026</p>
+    </footer>
+
+</body>
+</html>

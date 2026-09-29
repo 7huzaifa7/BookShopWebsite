@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
+    
+    <title>About Us</title>
+
+    <link rel="stylesheet" href="../cssFile/index.css">
+</head>
+
+<body class="aboutPage">
+
+    <!-- NAVBAR (same as other pages respnsive) -->
+    <div class="navbar">
+        <button class="menuBtn" onclick="toggleMenu()">☰</button>
+
+        <div id="menuDropdown" class="navigationSection" style="display:none;">
+            <a href="../htmlFiles/index.html">Home</a>
+            <a href="../htmlFiles/aboutUs.html">About Us</a>
+            <a href="../htmlFiles/contactUs.html">Contact Us</a>
+        </div>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById("menuDropdown");
+            menu.style.display = (menu.style.display === "none") ? "flex" : "none";
+        }
+    </script>
+
+    <!-- MAIN CONTENT -->
+    <div class="aboutContainer">
+
+        <!-- Box 1 -->
+        <div class="aboutBox">
+            <h1 class="aboutTitle">About BookVault</h1>
+            <p class="aboutTxt">
+                BookVault is inspired by Minecraft as its one of my favourite games , I was inspired by the pixel/sqaures theme in the game which motivated me to make a pixel styled website for books, created to give a simple and reliable way 
+                to browse, compare, and purchase titles and expand personal interests. I used Youtube tutorials to learn these glow effects .
+            </p>
+        </div>
+
+        <!-- Box 2 -->
+        <div class="aboutBox">
+            <h2 class="aboutSub">Developer Information</h2>
+            <p class="aboutTxt">
+                <strong>Name:</strong> Huzaifa Zubair<br>
+                <strong>Student ID:</strong> 24807595<br>
+                <strong>Course:</strong> BSc Computer Science<br>
+                <strong>Year:</strong> First Year<br>
+                <strong>University:</strong> Manchester Metropolitan University
+            </p>
+        </div>
+
+        <!-- Box 3 -->
+        <div class="aboutBox">
+            <h2 class="aboutSub">Website Purpose</h2>
+            <p class="aboutTxt">
+                This website was developed as part of a first‑year university courseowrk to demonstrate
+                front‑end  and backend development skills such as layout design, responsive pages, and user‑friendly
+                navigation. The goal was to create a clean and accessible interface that works well on
+                both desktop and mobile devices.
+            </p>
+        </div>
+
+        <!-- Box 4 -->
+        <div class="aboutBox">
+            <h2 class="aboutSub">Additional Information</h2>
+            <p class="aboutTxt">
+                BookVault is not a real store. All book listings, prices, and features are for educational
+                purposes only. The website includes multiple pages to improve user experience and show
+                understanding of modern web design.
+            </p>
+        </div>
+
+        <a href="../htmlFiles/index.html" class="homeBtn">Return Home</a>
+
+    </div>
+
+    <footer class="footer">
+        <p>BookVault © 2026</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title >Payment - BookVault</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../cssFile/index.css">
+    <script src="../jsFiles/pay.js" defer></script>
+</head>
+
+<body class="paymentPage">
+
+
+    <!-- CLEAN HEADER WITH BURGER ONLY -->
+    <nav class="navbar">
+        <button class="menuBtn" onclick="toggleMenu()">☰</button>
+
+        <div class="navigationSection" id="navLinks">
+            <a href="../htmlFiles/index.html">Home</a>
+            <a href="../htmlFiles/aboutUs.html">About Us</a>
+            <a href="../htmlFiles/contactUs.html">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- PAGE TITLE -->
+    
+    <div class="paymentHeadingWrapper">
+    <h1 class="paymentHeading">Payments</h1>
+</div>
+
+
+    <!-- CARD ICONS -->
+    <div id="cardImgs">
+        <img src="../images/mastercard.png" alt="Mastercard Payment">
+        <img src="../images/visa.jpg" alt="Visa Payment">
+        <img src="../images/amex.png" alt="American Express Payment">
+        <img src="../images/maestro.png" alt="Maestro Payment">
+        <img src="../images/discover.png" alt="Discover Payment">
+    </div>
+
+    <!-- PAYMENT FORM -->
+    <div class="paymentContainer">
+        <form id="paymentForm">
+
+            <label for="cardNumber">Card Number</label>
+            <input type="text" id="cardNumber" placeholder="Enter 16-digit card with no spaces ">
+
+            <label for="expMonth">Expiration Month</label>
+            <input type="number" id="expMonth" placeholder="MM" min="1" max="12">
+
+            <label for="expYear">Expiration Year</label>
+            <input type="number" id="expYear" placeholder="YYYY">
+
+            <label for="cvv">Security Code (CVV)</label>
+            <input type="text" id="cvv" placeholder="3‑4 digit code">
+
+            <button type="submit" id="continueBtn">Continue</button>
+
+        </form>
+    </div>
+    <div id="messageBox" class="messageBox"></div> <!--Good looking alert box-->
+
+
+
+
+
+    <footer class = "footer">
+    <p>BookVault © 2026 </p> <!--Footer section-->
+
+        <!--Footer extra info-->
+    <footer>
+    
+   All payment information entered on this page is processed securely and in accordance with standard financial data protection practices. Card details are used for transaction verification and are not stored by this system , none of your persoanl data is stored within our database.
+</footer>
+
+</footer>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+    

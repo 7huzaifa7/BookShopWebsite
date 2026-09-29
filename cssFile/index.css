@@ -1,0 +1,970 @@
+
+/* Main Page Index.html */
+
+
+/* ===========================
+   LOGO
+   =========================== */
+
+#MainTitle {
+    font-family: "Press Start 2P";
+    color:  white;
+    text-align: center;
+    justify-content: center;
+    opacity: 0.9;
+
+    
+
+    background: rgba(0, 0, 0, 0.55); /* soft black tint */
+    padding: 10px 20px; /* space around text */
+
+    width: fit-content;
+    max-width: 90%;
+    margin: 0 auto;
+
+    height: auto; /* shrinks on phones */
+}
+
+/* Pixel-style line under logo */
+.logo-line {
+    width: 60%;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.7);  /* brighter pixel line */
+    margin: 10px auto 20px auto;
+    border-radius: 2px;
+}
+
+
+/* ===========================
+   BODY
+   =========================== */
+
+body {
+    background-image: url("../images/mainBackgroundImg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: "Pixelify Sans", sans-serif;
+    color: white;
+    position: relative;
+}
+
+
+/* ===========================
+   HEADER (Slogan Box)
+   =========================== */
+
+header {
+    width: 50%;
+    margin: 20px auto;
+
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center; /* centre slogan */
+    align-items: center;
+    padding: 10px 15px;
+
+    border: 4px solid #000; /* thick black border */
+    box-shadow: 0 0 12px #000; /* neon black */
+}
+
+/* Slogan text */
+.slogan {
+    font-size: 1.6rem;
+    text-align: center;
+    margin: 0;
+}
+
+
+/* ===========================
+   NAVBAR + MENU
+   =========================== */
+
+.navbar {
+    position: absolute;  /* desktop only */
+    top: 20px;
+    right: 20px;
+    z-index: 9999; /* stays above everything */
+}
+
+/* Hamburger button */
+.menuBtn {
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 1.8rem;
+    padding: 8px 14px;
+
+    background: rgba(0, 0, 0, 0.45); /* soft tint behind icon */
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+
+    color: white;
+    cursor: pointer;
+
+    backdrop-filter: blur(3px); /* makes it look premium */
+    transition: 0.25s ease;
+
+    text-align: center;
+    justify-content: center;
+}
+
+.menuBtn:hover {
+    background: rgba(0, 0, 0, 0.65);
+    border-color: black;
+    transform: translateY(-2px);
+}
+
+/* Dropdown menu container */
+.navigationSection {
+    display: flex;
+    flex-direction: column;
+
+    text-align: center;
+    align-items: center;
+
+    position: absolute; /* prevents pushing layout */
+    top: 70px; /* below the hamburger */
+    right: 20px; /* aliggned with hamburger icon */
+
+    background: rgba(0, 0, 0, 0.85); /* darker + cleaner */
+    padding: 15px 20px;
+    margin-top: 12px;
+    border-radius: 10px;
+
+    width: 100px; /* wider menu */
+    gap: 12px; /* spacing between links */
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.6); /* subtle shadow */
+}
+
+/* Menu links */
+.navigationSection a {
+    color: white;
+    text-decoration: none;
+    font-family: "Pixelify Sans", sans-serif;
+    padding: 8px 0;
+}
+
+.navigationSection a:hover {
+    text-decoration: underline;
+    color: #00ff88;
+}
+
+
+/* ===========================
+   BOOK SECTION (Mobile First)
+   =========================== */
+
+.bookSection {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* separate each book */
+    align-items: center;
+    justify-content: center;
+}
+
+.bookSection > div {
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 12px;
+    border: 5px solid #000000;
+    padding: 10px;
+
+    width: 100%;
+    max-width: 400px; /* responsive */
+
+    color: white;
+    box-shadow: 0 0 12px #000000;
+
+    display: flex;
+    flex-direction: column;
+    row-gap: 25px; /* space between each book */
+
+    min-height: 650px; /* keeps all book boxes same height */
+
+    transition: transform 0.15s ease;
+}
+
+
+/* ===========================
+   PAY BUTTONS
+   =========================== */
+
+.payBtn {
+    display: inline-block;
+    background:#72b472;
+    border-radius: 5px;
+    color: black;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.payBtn:hover {
+    background: #00ff88; /* brighter neon green */
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 255, 100, 0.6);
+}
+
+
+/* ===========================
+   BOOK CONTENT (Images + Text)
+   =========================== */
+
+.descriptionTxt {
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 1rem;
+    line-height: 1.55;
+    color: #e8ffe8;
+    text-align: center;
+    margin: 0 12px 12px 12px;
+}
+
+.bookImg {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+
+    border: 3px solid rgba(24, 103, 55, 0.4);
+    border-radius: 10px;
+    padding: 4px;
+    background: #000;
+
+    margin: 0 auto 10px auto;
+    box-shadow: 0 0 10px rgba(237, 225, 225, 0.25);
+}
+
+.bookSection h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-align: center;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 6px;
+}
+
+
+/* ===========================
+   FOOTER
+   =========================== */
+
+footer {
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 20px;
+
+    color: greenyellow;
+    background: rgba(0, 0, 0, 0.5);
+    font-size: 1.0rem;
+    letter-spacing: 0.9px;
+
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+}
+
+
+/* ===========================
+   MEDIA QUERY (Desktop Layout)
+   =========================== */
+
+@media (min-width: 800px) {
+
+    .bookSection {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+
+        column-gap: 30px;
+        row-gap: 30px;
+        justify-items: center;
+
+        max-width: 750px;
+        margin: 0 auto;
+    }
+     /* fix spacing between book boxes on desktop */
+    .bookSection > div {
+        margin-bottom: 0; /* remove mobile spacing override */
+    }
+}
+
+
+/* ===========================
+   MOBILE
+   =========================== */
+
+@media (max-width: 768px) {
+
+    /*  header now full width */
+    header {
+        width: 50%;
+        padding: 10px 15px;
+        display: flex;
+        justify-content: space-between; /* slogan left, menu right */
+        align-items: center;
+    }
+
+    /* navbar stays inside header */
+    .navbar {
+        top:70px;
+        position: absolute;
+        margin-left: auto; /* pushes to right */
+    }
+
+    /* book boxes shrink properly */
+    .bookSection > div {
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
+    }
+
+    /*  images shrink */
+    .bookImg {
+        width: 100%;
+        height: auto;
+    }
+
+    /* hide side quotes properly on phones */
+    .side-quote-box {
+        display: none !important; 
+    }
+
+
+    /* centre the menu links inside the dropdown */
+    .navigationSection {
+        right: 10px; /* aligns with burger */
+        left: auto;
+        text-align: center; 
+        align-items: center; 
+    }
+}
+
+
+/* ===========================
+   SIDE QUOTE BOXES
+   =========================== 
+   
+   THESE HIDE ON PHONE VIEW */
+
+.side-quote-box {  
+    transform: translateY(-50%);
+    position: absolute; /* makes the boxes stay there in dekstop view but move in phone so it dissapears*/
+    top:50%;
+
+    width: 130px;
+    padding: 200px 5px;
+
+    background: rgba(0, 0, 0, 0.55);
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    border-radius: 12px;
+
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 1.5rem;
+    color: #e8ffe8;
+    text-align: center;
+    line-height: 1.6;
+
+    box-shadow: 0 0 12px rgba(0, 255, 100, 0.35);
+    opacity: 0.95;
+
+    
+    z-index: 5;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.left-quote { left: 0; margin-left: 10px; }
+.right-quote { right: 0; margin-right: 10px; }
+
+
+/* ===========================
+   HOVER EFFECTS
+   =========================== */
+
+.bookSection > div:hover {  /* when hover over the book sections boxes theres like a mini hover zoom effect*/
+    transform: scale(1.03);
+}
+
+
+/* ==============================================================
+   PAYMENT PAGE HEADING
+   =========================== */
+
+   /* change backgorund*/
+
+   .paymentPage {
+ background-image: url("../images/paymentPage.jpg");
+  background-size: cover;        /* prevents stretching */
+    background-position: center;   /* keeps focus area centred */
+    background-repeat: no-repeat;  /* no tiling */
+    background-attachment: fixed;  /*  parallax effect */
+}
+
+/* changes input text colour*/
+
+.paymentPage input {
+    color: #7fffc8 !important; /* overides the white body text*/
+    /*font-family: "sans-serif" !important; /*clearer to read*. */
+}
+
+
+
+   body {
+    font-family: "Pixelify Sans", sans-serif;
+   }
+
+.paymentHeading {
+    font-family: "Pixelify Sans", sans-serif;
+    color: #7fffc8;
+    font-size: 2.5rem;
+    text-align: center;
+
+    margin: 40px auto 25px auto; /* centres the box on the page */
+
+    display: inline-block;       /* makes the box hug the text */
+    padding: 10px 20px;
+
+    background: rgba(0, 0, 0, 0.65);
+    border: 3px solid black;     /* clean black border */
+    border-radius: 8px;
+
+    /* remove forced height so it centres naturally */
+    height: auto;
+
+  
+    
+    /* this centers */
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+
+
+/* ===========================
+   CARD ICONS ROW
+   =========================== */
+
+#cardImgs {
+    display: flex;
+justify-content: center;
+    gap: 30px;
+    margin: 30px auto;
+
+    width: 90%; /* good for mbiles too*/
+    max-width: 800px;
+    height: 100px;
+                 
+    background: rgba(0, 0, 0, 0.55); /* tint */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,255,100,0.25);
+}
+
+
+#cardImgs img {
+    width: 130px;
+    max-width: 22vw; /* shrink on mobile */
+
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.6);
+}
+
+/* this makes the webpage work smoothly on phones */
+@media (max-width: 600px) {
+    #cardImgs {
+        width: 95%;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    #cardImgs img {
+        width: 70px;
+        max-width: 18vw;
+    }
+}
+
+
+
+/* ===========================
+   PAYMENT FORM CONTAINER
+   =========================== */
+
+.paymentContainer {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto 60px auto;
+    padding: 35px;
+
+    background: rgba(0, 0, 0, 0.55);
+    border-radius: 12px;
+    border: 3px solid rgba(255, 255, 255, 0.25);
+
+    box-shadow: 0 0 15px rgba(0, 255, 100, 0.35);
+}
+
+
+/* ==============+==========
+   FORM LABELS + INPUTS
+   =========================== */
+
+.paymentContainer label {
+    display: block;
+    font-family: "Pixelify Sans", sans-serif;
+    color: #e8ffe8;
+    margin-bottom: 6px;
+ margin-top: 14px;
+    font-size: 1.05rem;
+}
+
+.paymentContainer input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+
+    border: 2px solid rgba(255,255,255,0.25);
+    background: rgba(0,0,0,0.4);
+    color: white;
+
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 1rem;
+
+    box-shadow: 0 0 6px rgba(0,0,0,0.4);
+}
+
+/*======================================
+ GOOD LOOKING ALERT BOX + ERRORS */
+ .paymentForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 120px auto 20px auto;
+}
+
+.paymentForm label {
+    color: #e8ffe8;
+    font-size: 1rem;
+}
+
+.paymentForm input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid rgba(255,255,255,0.25);
+    background: rgba(0,0,0,0.4);
+    color: white;
+    font-family: "Pixelify Sans", sans-serif;
+}
+
+.payBtn {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #72b472;
+    color: black;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-family: "Pixelify Sans", sans-serif;
+}
+
+.payBtn:hover {
+    background: #8cd98c;
+}
+
+/* ERROR + SUCCESS MESSAGE BOX */
+.messageBox {
+    max-width: 400px;
+    margin: 15px auto 0 auto;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 1.3rem;
+    font-family: "Pixelify Sans, sans-serif";
+    text-align: center;
+    display: none;
+}
+
+/* ERROR STYLE */
+.messageBox.error {
+    border: 3px solid #ff3b3b !important;
+    background: rgba(0, 0, 0, 0.6) !important;
+    color: #ff4d4d !important;
+}
+
+/* SUCCESS STYLE */
+.messageBox.success {
+    border: 3px solid #72b472 !important;
+    background: rgba(0, 0, 0, 0.6) !important;
+    color: #9aff9a !important;
+}
+
+
+
+
+
+/* ===========================
+   CONTINUE BUTTON
+   =========================== */
+
+#continueBtn {
+    width: 100%;
+    margin-top: 30px;
+    padding: 14px;
+
+    background: #72b472;
+    color: black;
+    font-weight: bold;
+    font-size: 1.2rem;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+    transition: 0.25s ease;
+
+     font-family: "Pixelify Sans", sans-serif;
+
+}
+
+/* red glow to warn payment , red colour seen as brighter and serious */
+
+#continueBtn:hover {
+    background: red;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(247, 2, 2, 0.6);
+}
+
+
+/* ===========================
+   RESPONSIVE DESIGN
+   =========================== */
+
+@media (max-width: 600px) {
+
+    .paymentPage input {
+        width: 100%;
+        max-width: 400px;
+        padding: 6px 5px;
+        font-size: 0.85rem;
+    }
+    #cardImgs img {
+        width: 70px;
+    }
+
+    .paymentContainer {
+        padding: 20px;
+        width: 400;
+    }
+
+    .paymentHeading {
+        font-size: 1.6rem;
+    }
+
+    
+}
+/* Payement Page End ========================================*/
+
+/* ===========================--
+   SUCCESS PAGE 
+   =========================== */
+
+
+   
+.successPage {
+    background-image: url("../images/success.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    font-family: "Pixelify sans", sans-serif;
+    color: white;
+
+}
+
+
+
+
+/* Main container */
+.successContainer {
+    background: rgba(0, 0, 0, 0.45);
+    border: 3px solid #1f3d1f; /* subtle green border */
+    border-radius: 12px;
+
+    max-width: 500px;
+    width: 90%;
+
+    margin: 120px auto 0 auto;
+    padding: 25px;
+
+    text-align: center;
+}
+
+
+/* Title */
+.successTitle {
+    font-size: 2rem;
+    color: #9cff9c; /* soft green */
+    margin-bottom: 15px;
+}
+
+
+/* Message text */
+.successMsg {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+
+/* Return home button */
+.homeBtn {
+    display: inline-block;
+    background: #72b472;
+    padding: 12px 20px;
+    border-radius: 6px;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+
+.homeBtn {  /* return to home button colour*/
+    background: #8cd98c;
+}
+
+.homeBtn:hover {
+    background: #00ff88; /* brighter neon green */
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 255, 100, 0.6);
+}
+
+
+
+/* Footer */
+.footer {
+    margin-top: auto;
+    text-align: center;
+    padding: 20px 0;
+    color: #b6ffb6;
+    font-size: 0.9rem;
+}
+
+/* ===========================
+   ABOUT US PAGE
+   =========================== */
+
+.aboutPage {
+    background-image: url("../images/aboutUs.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    font-family: "Pixelify Sans", sans-serif;
+    color: white;
+}
+
+/* Main container that holds all boxes */
+.aboutContainer {
+    width: 90%;
+    max-width: 900px;
+    margin: 120px auto 40px auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Each section box */
+.aboutBox {
+    background: rgba(0, 0, 0, 0.8);
+    border: 3px solid #1f3d1f; /* subtle green border */
+    border-radius: 12px;
+
+    padding: 25px;
+    text-align: center;
+
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.8);
+}
+
+/* Title */
+.aboutTitle {
+    font-size: 2rem;
+    color: #9cff9c;
+    margin-bottom: 15px;
+}
+
+/* Subheadings */
+.aboutSub {
+    font-size: 1.4rem;
+    color: #b6ffb6;
+    margin-bottom: 10px;
+}
+
+/* Paragraph text */
+.aboutTxt {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #e8ffe8;
+}
+
+/* Return home button */
+.homeBtn {
+    display: inline-block;
+    background: #6bef6b;
+    padding: 12px 20px;
+    border-radius: 6px;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+.homeBtn:hover {
+    background: #1fd71f;
+}
+
+/* Footer */
+.footer {
+    margin-top: auto;
+    text-align: center;
+    padding: 20px 0;
+    color: #b6ffb6;
+    font-size: 0.9rem;
+}
+
+/* =============================-==========================
+   CONTACT PAGE
+   ================================ */
+
+.contactPage {
+    background-image: url("../images/aboutUs.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+    font-family: "Pixelify Sans", sans-serif;
+    color: white;
+}
+
+/* Main container */
+.contactContainer {
+    width: 90%;
+    max-width: 900px;
+    margin: 120px auto 40px auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Each box */
+.contactBox {
+    background: rgba(0, 0, 0, 0.80);
+    border: 3px solid #1f3d1f;
+    border-radius: 12px;
+
+    padding: 25px;
+    text-align: center;
+
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.6);
+}
+
+/* Titles */
+.contactTitle {
+    font-size: 2rem;
+    color: #9cff9c;
+    margin-bottom: 15px;
+}
+
+.contactSub {
+    font-size: 1.4rem;
+    color: #b6ffb6;
+    margin-bottom: 10px;
+}
+
+/* Text */
+.contactTxt {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #e8ffe8;
+}
+
+/* Form */
+.contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.contactForm label {
+    text-align: left;
+    color: #e8ffe8;
+    font-size: 1rem;
+}
+
+.contactForm input,
+.contactForm textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+
+    border: 2px solid rgba(255,255,255,0.25);
+    background: rgba(0,0,0,0.4);
+    color: white;
+
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 1rem;
+}
+
+/* Button */
+.contactBtn {
+    background: #72b472;
+    color: black;
+    font-family: "Pixelify Sans", sans-serif;
+
+    font-weight: bold;
+    font-size: 1.1rem;
+
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.contactBtn:hover {
+    background: #32d332;
+}
+
+/* Footer */
+.footer {
+    margin-top: auto;
+    text-align: center;
+    padding: 20px 0;
+    color: #b6ffb6;
+    font-size: 0.9rem;
+}
